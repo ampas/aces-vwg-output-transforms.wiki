@@ -13,4 +13,6 @@
 6. Graeme W. Gill, A solution to CIECAM02 numerical and range issues. Color Imaging Conference 2008
 https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/cic/16/1/art00062
 
+7. Wheatley K, Quadratic extension to Gill hyperbolic https://www.desmos.com/calculator/1dlbpvgeis
+
 
