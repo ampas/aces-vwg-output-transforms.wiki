@@ -5,3 +5,10 @@
 2. Hellwig L, Stolitzka D, Fairchild MD. Extending CIECAM02 and CAM16 for the Helmholtz–Kohlrausch effect. Color Res Appl. 2022;1-9. doi:10.1002/col.22793
 
 3. Mansencal, Thomas, Mauderer, Michael, Parsons, Michael, Shaw, Nick, Wheatley, Kevin, Cooper, Sean, Vandenberg, Jean D., Canavan, Luke, Crowson, Katherine, Lev, Ofek, Leinweber, Katrin, Sharma, Shriramana, Sobotka, Troy James, Moritz, Dominik, Pppp, Matt, Rane, Chinmay, Eswaramoorthy, Pavithra, Mertic, John, Pearlstine, Ben, … Downs, Tucker. (2022). Colour 0.4.2 (0.4.2). Zenodo. https://doi.org/10.5281/zenodo.7367239
+
+4. Wang Z, Gao C, Xu Y, et al. Further investigation on the modified hyperbolic function in the CAM16 color appearance model. Color Res Appl.2019;44:359–366. https://doi.org/10.1002/col.22347
+
+5. Schlömer, Nico Algorithmic improvements for the CIECAM02 and CAM16 color appearance models https://doi.org/10.48550/arXiv.1802.06067
+
+
+
