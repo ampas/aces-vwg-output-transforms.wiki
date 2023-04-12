@@ -10,5 +10,7 @@
 
 5. Schlömer, Nico Algorithmic improvements for the CIECAM02 and CAM16 color appearance models https://doi.org/10.48550/arXiv.1802.06067
 
+6. Graeme W. Gill, A solution to CIECAM02 numerical and range issues. Color Imaging Conference 2008
+https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/cic/16/1/art00062
 
 
