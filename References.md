@@ -16,3 +16,7 @@ https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/ci
 7. Wheatley K, Quadratic extension to Gill hyperbolic https://www.desmos.com/calculator/pylusf1ruw
 
 
+#Tonescale#
+
+8. https://community.acescentral.com/t/output-transform-tone-scale/3498/224
+   https://www.desmos.com/calculator/d37z5t5lr5
