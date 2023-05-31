@@ -1,3 +1,5 @@
+## Colour Appearance Models
+
 1. Hellwig L, Fairchild MD. Brightness, lightness, colorfulness, and chroma in CIECAM02 and CAM16. Color Res Appl. 2022;1-13. doi:10.1002/col.22792
  Retrieved from http://markfairchild.org/PDFs/PAP45.pdf
 [hellwig2022_PAP45.pdf](https://github.com/ampas/aces-vwg-output-transforms/files/11161047/hellwig2022_PAP45.pdf)
@@ -16,7 +18,7 @@ https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/ci
 7. Wheatley K, Quadratic extension to Gill hyperbolic https://www.desmos.com/calculator/pylusf1ruw
 
 
-#Tonescale#
+## Tonescale
 
 8. https://community.acescentral.com/t/output-transform-tone-scale/3498/224
    https://www.desmos.com/calculator/d37z5t5lr5
